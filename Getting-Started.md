@@ -1,5 +1,3 @@
-# Getting Started
-
 Alright, you've decided to create your own TaTaCon instead of buying a Hori or one of those knockoffs. 
 <br>
 <br>
