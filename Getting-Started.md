@@ -1,1 +1,20 @@
-tbd
+# Getting Started
+
+Alright, you've decided to create your own TaTaCon instead of buying a Hori or one of those knockoffs. 
+<br>
+<br>
+Here's a few disclaimers before we begin:
+- This will probably cost you a little more than a Hori
+- Soldering skills are optional, but would help tremendously
+- If you are unable to get easy access to these tools (or it's too expensive to rent), you're better off buying a Hori
+  - Jigsaw (you could use a handsaw but jigsaw is preferred)
+  - Drill
+  - Scissors
+  - Ruler
+  - Soldering kit **(OPTIONAL)**
+  - Wire Cutters **(OPTIONAL)**
+- If you do not feel comfortable handling any of the above tools (except Soldering kit) you're better off buying a Hori
+- You will also need access to a Computer with either Windows, Linux, or Mac OS
+<br>
+<br>
+If you're still good to go, go ahead and move on to Step 1
