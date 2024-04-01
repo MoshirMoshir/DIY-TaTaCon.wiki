@@ -14,5 +14,5 @@ Here's a few disclaimers before we begin:
 - If you do not feel comfortable handling any of the above tools (except Soldering kit) you're better off buying a Hori
 - You will also need access to a Computer with either Windows, Linux, or Mac OS
 <br>
-<br>
+
 If you're still good to go, go ahead and move on to [Step 1](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-1-‐-Choosing-a-Size)
