@@ -1,5 +1,5 @@
 ### Raw Materials
-```Big TaTaCon```
+```Big TaTaCon, Total: ~$121.09```
 - 1/2" 24"x48" Panel of Wood ~$25.90
 - Leonardo Arduino $24.99
 - Dupont Wires $6.98
@@ -9,8 +9,8 @@
 - 1/4" Nuts $8.98
 - Rubber Washers $8.99
 - 1/8" 12"x36" Gum Rubber $23.75
-- 
-```Small TaTaCon```
+
+```Small TaTaCon, Total: ~$101.96```
 - 1/4" 2'x2' Panel of Plywood $9.56
 - Arduino Micro (with Headers) $23.93
 - Dupont Wires $6.98
