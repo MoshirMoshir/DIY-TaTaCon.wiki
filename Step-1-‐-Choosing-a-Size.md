@@ -20,3 +20,9 @@ My recommendation is to use 1/4" for anything 12 inches or smaller and 1/2" for 
 > Example of the 24x24" wood panel I got for my small TaTaCon (This also allowed me to cut out 4 circles and make 2 small TaTaCons!)
 
 ![Wood Panel Example](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Wood.jpg)
+
+
+
+```<<<``` [Getting Started](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Getting-Started)
+
+[Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-‐-Cutting-the-Wood) ```>>>```
