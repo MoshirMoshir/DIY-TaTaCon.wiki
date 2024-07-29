@@ -2,13 +2,13 @@ The first thing to decide when building your own TaTaCon is how big you want it.
 
 > Personally, I made my big one 18 inches in diameter and my small one 12 inches.
 
-The official arcade drums are usually 16-18 inches (Someone fact check this) and the TaikoForce is 16.93 inches, but you can really make this whatever size you want.
+The official arcade drums are about 16-18 inches (Someone fact check this), but you can make this whatever size you want.
 
 ---
 
-Once you decide on what size you want, you will have to get a piece of wood that can cut into **TWO** circles of your chosen diameter. (One will be further cut into the front Dons and Kats while the other will act as a backplate).
+Once you decide on what size you want, you will have to get some wood that can cut into **TWO** circles of your chosen diameter. (One will be further cut into the front Dons and Kats while the other will act as a backplate). Two circles do not need to fit on one piece of wood, you can get two pieces of wood as long as they can cut one whole circle of your chosen diameter.
 
-> i.e. if you want a 12 inch diameter TaTaCon, you will need to get at least a 12x24 inch panel of wood.
+> i.e. if you want a 12 inch diameter TaTaCon, you will need to get at least a 12x24 inch panel of wood or two 12x12 inch panels.
 
 Additionally, you will have to decide on the thickness of the wood.
 
