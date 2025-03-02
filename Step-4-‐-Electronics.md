@@ -18,4 +18,4 @@ Additionally, I cut 4 females, and soldered them all together to a male, so that
 By the end of all the wiring, it should look something like this:
 ![Finished wiring](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Arduino_Back.jpg)
 
-```<<<``` [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) | [TBD]() ```>>>```
+```<<<``` [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) | [Step 5](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together) ```>>>```
