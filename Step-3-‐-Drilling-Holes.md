@@ -6,4 +6,4 @@ I recommend having 3 points of contacts for both the Dons and Kas (Unless it's s
 
 ![Drilled holes](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Wood_Cut.jpg)
 
-```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-1-%E2%80%90-Choosing-a-Size) | [Step 4](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) ```>>>```
+```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-%E2%80%90-Cutting-the-Wood) | [Step 4]() ```>>>```
