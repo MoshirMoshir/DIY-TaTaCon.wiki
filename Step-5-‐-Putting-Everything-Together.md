@@ -8,7 +8,7 @@ Each frontplate should get a piezo sensor either taped, or glued (hotglue works 
 
 ---
 
-The Arduino can go between the front and backplate, I personally screwed them into the backplate, but you can probably just tape it to, as long as it doesn't move/fall out which would disconnect the sensors. Here's what they should be lookin like:
+The Arduino can go between the front and backplate, I personally screwed them into the backplate, but you can probably just tape it too, as long as it doesn't move/fall out which would disconnect the sensors. Here's what they should be lookin like:
 
 > I also drilled a hole in the backplate to slot the usb wire through to connect to the computer/switch.
 
