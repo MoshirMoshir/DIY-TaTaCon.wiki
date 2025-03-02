@@ -12,7 +12,7 @@ When drilling, you should drill the holes with the Dons and Kas plates ON the ba
 At this point, you can slot in the screws, a rubber washer (if you have), and a nut to secure the screw to the plates:
 ![Screws attached to front plate](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Wires.jpg)
 
-Eventually, we'll attach the front plates to the back plates with another rubber washer and nut on the other side:
+Eventually, we'll attach the front plates to the back plates with another rubber washer, nut, and more nuts on the other side to secure them:
 ![Screws fully assembled](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Washers.jpg)
 
 ```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-%E2%80%90-Cutting-the-Wood) | [Step 4]() ```>>>```
