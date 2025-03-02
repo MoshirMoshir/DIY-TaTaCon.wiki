@@ -5,7 +5,8 @@
 ### [Step 3 - Drilling the Holes](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes)
 ### [Step 4 - Electronics](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-4-%E2%80%90-Electronics)
 ### [Step 5 - Putting Everything Together](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together)
-### [ Step 6 - Final Touches](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-6-%E2%80%90-Final-Touches)
+### [Step 6 - Final Touches](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-6-%E2%80%90-Final-Touches)
+### [Step 7 - Firmware](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-7-%E2%80%90-Firmware)
 
 
 
