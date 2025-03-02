@@ -3,7 +3,7 @@ Oh boy, here comes the hard part. For the electronics, you'll need 4 piezo senso
 
 Now depending on how you're doing this, this can be pretty easy or pretty hard.
 
-Essentially, all you need to do is connect the piezo sensors to A0-A3 (one wire from each piezo to one pin on the Arduino) and the other wire from each piezo sensor to ground. So you could just tape the wires together, or if they have proper connections, just plug them in. 
+Essentially, all you need to do is connect the piezo sensors to A0-A3 (one wire from each piezo to one pin on the Arduino) and the other wire from each piezo sensor to the 3.3v. So you could just tape the wires together, or if they have proper connections, just plug them in. 
 
 The issue I had is that the piezo sensors were a bit short, so I bought a set of dupont wires, cut one end off, and the soldered them to the piezos to extend their length. 
 
