@@ -4,6 +4,7 @@
 ### [Step 2 - Cutting the Wood](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-‐-Cutting-the-Wood)
 ### [Step 3 - Drilling the Holes](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes)
 ### [Step 4 - Electronics](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-4-%E2%80%90-Electronics)
+### [Step 5 - Putting Everything Together](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together)
 
 
 
