@@ -6,7 +6,7 @@ You will need the [Arduino IDE](https://www.arduino.cc/en/software) in order to 
 
 
 
-## Happy Taikoing!
+# Happy Taikoing!
 
 
 ```<<<``` [Step 6](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-6-%E2%80%90-Final-Touches)
