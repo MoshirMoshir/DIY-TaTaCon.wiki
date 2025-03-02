@@ -1,6 +1,6 @@
 Now you need to drill some holes for the screws. Theoretically, you could just glue stands directly from the dons and kas to attach them to the backplate, but screws have the advantage of better stability, easier fixing, and easy access to the electronics in case something goes wrong.
 
-I recommend having 3 points of contacts for both the Dons and Kas, meaning 12 screws total (Unless it's small like my small TaTaCon Ka's I only used 2, 10 screws total)
+I recommend having 3 points of contacts for both the Dons and Kas, meaning 12 screws total (You can change accordingly, my small TaTaCon Ka's I only used 2, 10 screws total)
 When drilling, you should drill the holes with the Dons and Kas plates ON the backplate, and drill all the way through them both, so that way the holes are guaranteed to align. Just make sure you clamp or hold them down while you drill so they don't shift.
 
 > Notice how I drilled a bigger hole halfway into each hole, this is so the head of the screw will lay flat against the wood so when we glue on the rubber, there won't be bumps.
