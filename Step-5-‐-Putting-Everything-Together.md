@@ -16,4 +16,4 @@ The Arduino can go between the front and backplate, I personally screwed them in
 ![Big Assmebled](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Big_Assemble.jpg)
 
 
-```<<<``` [Step 4](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-4-%E2%80%90-Electronics) | [Step 6]() ```>>>```
+```<<<``` [Step 4](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-4-%E2%80%90-Electronics) | [Step 6](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-6-%E2%80%90-Final-Touches) ```>>>```
