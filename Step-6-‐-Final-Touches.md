@@ -19,4 +19,4 @@ For the stand, you can either cut out wood that elevates and angles the drum acc
 ![Laptop Stand](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/stand.jpg)
 
 
-```<<<``` [Step 5](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together) | [Step 7]() ```>>>```
+```<<<``` [Step 5](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together) | [Step 7](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-7-%E2%80%90-Firmware) ```>>>```
