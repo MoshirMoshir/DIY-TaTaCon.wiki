@@ -2,11 +2,7 @@ Now, we can start attaching everything together. You already know how to attach 
 
 Each frontplate should get a piezo sensor either taped, or glued (hotglue works great, but I just used electronic tape) around the areas where you think you'll hit (or approximate center).
 
-> The triangles are where I taped my sensors for the Big TaTaCon:
-
-![Big TaTaCon](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Big_No_Rubber.jpg)
-
-> Or here is where I taped them on the Small TaTaCon:
+> Here is where I taped them on the Small TaTaCon:
 
 ![Small TaTaCon](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Glueing.jpg)
 
