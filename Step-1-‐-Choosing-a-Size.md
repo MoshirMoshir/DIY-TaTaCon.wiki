@@ -6,7 +6,7 @@ The official arcade drums are about 16-18 inches (Someone fact check this), but 
 
 ---
 
-Once you decide on what size you want, you will have to get some wood that can cut into **TWO** circles of your chosen diameter. (One will be further cut into the front Dons and Kats while the other will act as a backplate). Two circles do not need to fit on one piece of wood, you can get two pieces of wood as long as they can cut one whole circle of your chosen diameter.
+Once you decide on what size you want, you will have to get some wood that can cut into **TWO** circles of your chosen diameter. (One will be used later for the Dons and Kas while the other will act as a backplate). Two circles do not need to fit on one piece of wood, you can get two pieces of wood as long as they can both cut to a whole circle of your chosen diameter.
 
 > i.e. if you want a 12 inch diameter TaTaCon, you will need to get at least a 12x24 inch panel of wood or two 12x12 inch panels.
 
