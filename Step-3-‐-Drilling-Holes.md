@@ -15,4 +15,4 @@ At this point, you can slot in the screws and use a nut to secure the frontplate
 Eventually, we'll attach the front plates to the back plates with another rubber washer, nut, and more nuts on the other side to secure them:
 ![Screws fully assembled](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Washers.jpg)
 
-```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-%E2%80%90-Cutting-the-Wood) | [Step 4]() ```>>>```
+```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-%E2%80%90-Cutting-the-Wood) | [Step 4](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-4-%E2%80%90-Electronics) ```>>>```
