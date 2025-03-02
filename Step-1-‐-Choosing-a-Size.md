@@ -23,4 +23,4 @@ My recommendation is to use 1/4" for anything 12 inches or smaller and 1/2" for 
 
 
 
-```<<<``` [Getting Started](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Getting-Started) <---> [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-‐-Cutting-the-Wood) ```>>>```
+```<<<``` [Getting Started](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Getting-Started) | [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-‐-Cutting-the-Wood) ```>>>```
