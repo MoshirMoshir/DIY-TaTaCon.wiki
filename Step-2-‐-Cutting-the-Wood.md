@@ -7,10 +7,10 @@ First, draw out the lines on one side of the wood to help guide your cuts. You'l
 
 You should now have your two circles drawn out. Next is splitting one of the circles into your Ka's and Don's. To do this, use a tool or the same method as above to measure out and draw each part. It is recommended to have a decent enough space between the Ka's and Don's, as well as to leave out the bottom portion of the drum since you'll unlikely hit there and you'll be able to use that area for a keypad for more controls later if you desire. Here's a blueprint of what mine looked like:
 
-> Big TaTaCon
+> Big TaTaCon:
 
 ![Measurements for big TaTaCon](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Big_Wood_Cut.jpg)
-> Small TaTaCon
+> Small TaTaCon:
 
 ![Measurements for small TaTaCon](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Wood_Measure.jpg)
 
@@ -25,7 +25,7 @@ Use a jigsaw if you were able to get one, or a handsaw to cut the circles out an
 Once you have completed the cuts, you can further sand the edges if you would like to smoothen them out.
 You should end with 5 pieces of wood per TaTaCon; 2 Dons, 2 Kas, 1 backplate.
 
-> (Ignore holes for now, we'll go over that in the next step)
+> (Ignore holes for now, we'll go over that in the next step):
 
 ![Cut wood (Small TaTaCon)](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Wood_Cut.jpg)
 
