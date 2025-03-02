@@ -8,6 +8,8 @@ Essentially, all you need to do is connect the piezo sensors to A0-A3 (one wire 
 ![Cut females](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Stripping.jpg)
 ![1-to-4](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Split.jpg)
 
+---
+
 By the end of all the wiring, it should look something like this:
 ![Finished wiring](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Arduino_Back.jpg)
 
