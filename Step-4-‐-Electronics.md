@@ -10,4 +10,4 @@ Essentially, all you need to do is connect the piezo sensors to A0-A3 (one wire 
 By the end of all the wiring, it should look something like this:
 ![Finished wiring](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Arduino_Back.jpg)
 
-```<<<``` [Step 1](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-1-%E2%80%90-Choosing-a-Size) | [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) ```>>>```
+```<<<``` [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) | [TBD]() ```>>>```
