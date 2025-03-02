@@ -19,4 +19,4 @@ Once you have completed the cuts, you can further sand the edges if you would li
 
 
 
-```<<<``` [Step 2](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-2-‐-Cutting-the-Wood) <---> [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/) ```>>>```
+```<<<``` [Step 1](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-1-%E2%80%90-Choosing-a-Size) | [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/) ```>>>```
