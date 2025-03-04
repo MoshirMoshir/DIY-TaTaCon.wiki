@@ -14,7 +14,7 @@ Here's a few disclaimers before we begin:
   - Soldering kit **(OPTIONAL)**
   - Wire Cutters **(OPTIONAL)**
 - If you do not feel comfortable handling any of the above tools you're better off buying a TaTaCon
-- You will also need access to a Computer with either Windows, Linux, or Mac OS
+- You will also need access to a Computer with either Windows, Linux, or Mac OS 
 <br>
 
 If you're still good to go, go ahead and move on to [Step 1](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-1-‐-Choosing-a-Size)
