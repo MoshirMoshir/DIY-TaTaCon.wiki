@@ -3,7 +3,7 @@ Alright, you've decided to create your own TaTaCon instead of buying a Hori or o
 <br>
 Here's a few disclaimers before we begin:
 - If you are not familiar or a beginner with tech/engineering, this shouldn't be too difficult, but will still require a bit of effort
--- If you are comfortable with electronics/engineering, this should be a breeze, and feel free to make modifications as needed!
+  - If you are comfortable with electronics/engineering, this should be a breeze, and feel free to make modifications as needed!
 - This will probably cost you a little more than a Hori
 - Soldering skills are optional, but would help tremendously
 - If you are unable to get easy access to these tools (or it's too expensive to rent), you're better off buying a TaTaCon
