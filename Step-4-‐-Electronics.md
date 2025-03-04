@@ -18,4 +18,8 @@ Additionally, I cut 4 females, and soldered them all together to a male, so that
 By the end of all the wiring, it should look something like this:
 ![Finished wiring](https://github.com/MoshirMoshir/DIY-TaTaCon/blob/main/images/Arduino_Back.jpg)
 
+---
+
+Alternatively, instead of wiring things directly to the Arduino, you could get the dupont wires and connect everything with a breadboard. This could be easier, as you would mostly just plug things into the bread board, no soldering needed, but you'll need to learn how a breadboard works, as I don't have any pictures at the moment.
+
 ```<<<``` [Step 3](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-3-%E2%80%90-Drilling-Holes) | [Step 5](https://github.com/MoshirMoshir/DIY-TaTaCon/wiki/Step-5-%E2%80%90-Putting-Everything-Together) ```>>>```
